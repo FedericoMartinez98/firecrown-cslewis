@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristianismo Puro e Simples — C.S. Lewis | Obra-Prima da Apologética</title>
+  <meta name="description" content="Explore a edição especial de capa dura de 'Cristianismo Puro e Simples' de C.S. Lewis. Informações completas, contexto histórico da BBC, os 4 livros explicados, o Trilema e compra direta na Amazon.">
+  
+  <!-- Google Fonts: Cinzel (Display Nobre), Plus Jakarta Sans (Interface), Cormorant Garamond (Citações), JetBrains Mono (Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <aside class="top-announcement" aria-label="Aviso de Destaque">
+    <div class="container announcement-content">
+      <span class="badge-gold">Best-Seller Atemporal</span>
+      <p class="announcement-text">
+        <span>🏆 <strong>1º Mais Vendido</strong> em Teologia e Apologética na Amazon</span>
+        <span class="sep">•</span>
+        <span>Avaliação <strong>4.9 / 5.0</strong> por mais de <strong>17.865 leitores</strong></span>
+      </p>
+      <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="announcement-link">
+        Ver na Amazon →
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header" id="mainHeader">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="Início">
+        <div class="brand-monogram">CSL</div>
+        <div class="brand-info">
+          <span class="brand-title">C.S. LEWIS</span>
+          <span class="brand-subtitle">Cristianismo Puro e Simples</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação Principal">
+        <a href="#sobre" class="nav-link">A Obra</a>
+        <a href="#radio-bbc" class="nav-link">Voz da BBC (1941)</a>
+        <a href="#quatro-livros" class="nav-link">Os 4 Livros</a>
+        <a href="#trilema" class="nav-link">O Trilema</a>
+        <a href="#citacoes" class="nav-link">Citações</a>
+        <a href="#detalhes" class="nav-link">Ficha Técnica</a>
+        <a href="#plano-leitura" class="nav-link">Guia de Leitura</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" title="Alternar Modo de Leitura Claro/Escuro" aria-label="Modo de Leitura">
+          <svg class="icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-cta-header">
+          <span>Comprar na Amazon</span>
+          <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
+        </a>
+
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Abrir Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Backdrop Overlay -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <span class="drawer-title">Menu de Navegação</span>
+      <button class="drawer-close" id="drawerClose">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#sobre" class="m-link">A Obra</a>
+      <a href="#radio-bbc" class="m-link">Voz da BBC (1941)</a>
+      <a href="#quatro-livros" class="m-link">Os 4 Livros</a>
+      <a href="#trilema" class="m-link">O Trilema</a>
+      <a href="#citacoes" class="m-link">Citações</a>
+      <a href="#detalhes" class="m-link">Ficha Técnica</a>
+      <a href="#plano-leitura" class="m-link">Guia de Leitura</a>
+      <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="btn btn-primary m-cta">Garantir Exemplar na Amazon</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- PINNED SCROLL HERO CONTAINER -->
+    <div class="hero-scroll-container" id="heroScrollContainer">
+      <section class="hero-sticky-track" id="hero">
+        <div class="hero-backdrop" style="background-image: url('assets/hero-bg.png');"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content-grid">
+          <!-- Left Column: Typography & CTAs -->
+          <div class="hero-text-col">
+            <div class="hero-tag-wrap">
+              <span class="hero-pill-badge">Thomas Nelson Brasil • Edição de Luxo</span>
+              <div class="rating-stars-badge" title="4.9 de 5 estrelas em 17.865 avaliações">
+                <span class="stars">★★★★★</span>
+                <span class="rating-num">4.9</span>
+                <span class="rating-count">(17.865)</span>
+              </div>
+            </div>
+
+            <h1 class="hero-main-title">
+              Cristianismo <br>
+              <span class="text-gold-gradient">Puro e Simples</span>
+            </h1>
+
+            <p class="hero-lead">
+              A mais lúcida e profunda defesa racional da fé cristã do século XX. Gravado originalmente nos microfones da BBC de Londres durante a Segunda Guerra Mundial, C.S. Lewis une lógica cortante e sensibilidade para desvendar o que há de essencial no cristianismo.
+            </p>
+
+            <!-- Pricing & Format Hub -->
+            <div class="hero-pricing-box">
+              <div class="price-details">
+                <div class="price-row-main">
+                  <span class="current-price">R$ 34,09</span>
+                  <span class="discount-pill">-47% OFF</span>
+                </div>
+                <span class="original-price">Preço de tabela: <s>R$ 64,90</s></span>
+                <span class="edition-type">Edição Capa Dura Especial com Fitilho e Verniz</span>
+              </div>
+
+              <div class="hero-cta-group">
+                <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" id="heroBuyBtn">
+                  <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                  <span>Comprar na Amazon</span>
+                </a>
+
+                <a href="#radio-bbc" class="btn btn-secondary btn-lg" id="heroListenBtn">
+                  <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                  <span>Ouvir Transmissão BBC</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Quick Trust Bullets -->
+            <div class="hero-trust-metrics">
+              <div class="metric-item">
+                <span class="m-val">288</span>
+                <span class="m-lbl">Páginas de Puro Raciocínio</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric-item">
+                <span class="m-val">1941</span>
+                <span class="m-lbl">Transmissões Históricas</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric-item">
+                <span class="m-val">#1</span>
+                <span class="m-lbl">Mais Vendido do Gênero</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Foreground Book Video Stage (Side-by-Side) -->
+          <div class="hero-book-col">
+            <div class="hero-book-video-stage" id="bookVideoStage">
+              <div class="video-ambient-glow"></div>
+              <div class="video-pedestal-shadow"></div>
+              
+              <div class="book-video-container">
+                <!-- Scrubbed Video with seamless blended background & iOS Safari Poster -->
+                <video 
+                  id="heroScrubVideo" 
+                  class="hero-foreground-video" 
+                  muted 
+                  playsinline 
+                  webkit-playsinline
+                  preload="auto" 
+                  poster="assets/f0.jpg"
+                  src="assets/hero-video-keyframes.mp4">
+                </video>
+
+                <!-- Interactive Page Turning Status Badge -->
+                <div class="book-interactive-badge" id="videoPageBadge">
+                  <span class="badge-pulse"></span>
+                  <span class="badge-text" id="videoPageIndicator">Role para abrir e folhear o livro</span>
+                </div>
+              </div>
+
+              <div class="book-badge-caption">
+                <svg class="shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                <span>Tradução oficial por <strong>Gabriele Greggersen</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SECTION: CONTEXTO HISTÓRICO & SIMULADOR DE ÁUDIO BBC 1941 -->
+    <section class="section radio-section" id="radio-bbc">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Londres, 1941 • Em Meio ao Blitzkrieg</span>
+          <h2 class="section-title">A Voz que Acalentou uma Nação em Chamas</h2>
+          <p class="section-desc">
+            Enquanto as bombas da Luftwaffe destruíam a Inglaterra, C.S. Lewis foi convidado pela rádio BBC para palestrar a soldados e famílias no front doméstico. Descubra a gravação e sinta a atmosfera dos pronunciamentos que deram origem ao livro.
+          </p>
+        </div>
+
+        <div class="radio-player-card">
+          <div class="radio-card-header">
+            <div class="radio-status">
+              <span class="live-dot"></span>
+              <span class="broadcast-callsign">BBC HOME SERVICE • 1941-1944</span>
+            </div>
+            <div class="vintage-knobs">
+              <span class="frequency-indicator">MW 345 kHz • Oxford Studio</span>
+            </div>
+          </div>
+
+          <div class="radio-player-body">
+            <div class="audio-visualizer-box">
+              <canvas id="waveformCanvas" width="600" height="90"></canvas>
+              <div class="radio-ambient-toggle">
+                <label class="switch-wrap" title="Adicionar ruído de vinil e rádio antigo de 1940">
+                  <input type="checkbox" id="vintageCrackToggle" checked>
+                  <span class="slider"></span>
+                  <span class="switch-label">Efeito Rádio de Época 1940</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="audio-controls-row">
+              <button class="audio-play-trigger" id="audioToggleBtn" aria-label="Reproduzir Áudio da Transmissão">
+                <svg class="icon-play" id="playIcon" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <svg class="icon-pause hidden" id="pauseIcon" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                <span id="audioButtonText">Ouvir Excertos das Palestras de Lewis</span>
+              </button>
+
+              <div class="audio-track-info">
+                <span class="track-title" id="trackTitleDisplay">Faixa: "A Lei da Natureza Humana e o Certo/Errado"</span>
+                <span class="track-duration" id="trackTimeDisplay">00:00 / 01:25</span>
+              </div>
+
+              <div class="track-selector">
+                <select id="trackSelect" class="form-select-vintage" aria-label="Selecione o Trecho da Transmissão">
+                  <option value="0">Episódio 1: A Lei Moral Universal</option>
+                  <option value="1">Episódio 2: A Grande Invasão Divina</option>
+                  <option value="2">Episódio 3: O Grande Pecado (O Orgulho)</option>
+                  <option value="3">Episódio 4: Fazer vs Gerar (A Trindade)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Live Synchronized Transcript -->
+            <div class="transcript-box">
+              <div class="transcript-header">
+                <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                <span>Transcrição em Tempo Real do Trecho Radiofônico:</span>
+              </div>
+              <p class="transcript-text" id="liveTranscript">
+                "Todo homem ouve com frequência pessoas brigando. Às vezes isso soa cômico, às vezes ofensivo; mas de qualquer modo, acho que podemos aprender algo muito importante ouvindo as coisas que elas dizem. Elas dizem frases como: 'Como você se sentiria se alguém fizesse isso com você?' ou 'Dê-me um pedaço, eu lhe dei do meu!'... A pessoa que fala não está simplesmente dizendo que a conduta do outro não lhe agrada. Ela está apelando para um padrão de comportamento que espera que o outro conheça."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: A ESTRUTURA DOS 4 LIVROS (INTERACTIVE EXPLORER) -->
+    <section class="section books-architecture-section" id="quatro-livros">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Arquitetura da Obra</span>
+          <h2 class="section-title">Os Quatro Livros em Um Só Volume</h2>
+          <p class="section-desc">
+            Lewis divide a sua argumentação em uma progressão magistral: parte da experiência humana cotidiana até os mais altos mistérios da teologia trinitária.
+          </p>
+        </div>
+
+        <!-- 4 Book Tabs Nav -->
+        <div class="book-tabs-nav" role="tablist">
+          <button class="book-tab-btn active" data-book="1" role="tab" aria-selected="true">
+            <span class="tab-idx">LIVRO I</span>
+            <span class="tab-name">O Certo e o Errado</span>
+          </button>
+          <button class="book-tab-btn" data-book="2" role="tab" aria-selected="false">
+            <span class="tab-idx">LIVRO II</span>
+            <span class="tab-name">A Fé Cristã</span>
+          </button>
+          <button class="book-tab-btn" data-book="3" role="tab" aria-selected="false">
+            <span class="tab-idx">LIVRO III</span>
+            <span class="tab-name">A Conduta Cristã</span>
+          </button>
+          <button class="book-tab-btn" data-book="4" role="tab" aria-selected="false">
+            <span class="tab-idx">LIVRO IV</span>
+            <span class="tab-name">Além da Personalidade</span>
+          </button>
+        </div>
+
+        <!-- Dynamic Book Content Card -->
+        <div class="book-detail-card" id="bookDetailDisplay">
+          <!-- Populated by JavaScript with high fidelity content -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: O FAMOSO TRILEMA DE LEWIS (AUT, AUT, AUT) -->
+    <section class="section trilemma-section" id="trilema">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Apologética Racional de Lewis</span>
+          <h2 class="section-title">O Famoso Trilema: Lunático, Mentiroso ou Senhor?</h2>
+          <p class="section-desc">
+            Lewis desmonta a visão simplista de que Jesus Cristo teria sido apenas um "grande mestre moral", forçando o leitor a uma conclusão lógica inescapável.
+          </p>
+        </div>
+
+        <div class="trilemma-quote-banner">
+          <blockquote>
+            "Um homem que fosse apenas homem e dissesse o tipo de coisas que Jesus disse não seria um grande mestre de moral. Seria um lunático — no mesmo nível de alguém que afirma ser um ovo cozido — ou então seria o próprio Diabo do Inferno. Você precisa fazer sua escolha."
+          </blockquote>
+          <cite>— C.S. Lewis, Livro II: No que acreditam os cristãos</cite>
+        </div>
+
+        <div class="trilemma-grid">
+          <!-- Option 1: Lunático -->
+          <div class="trilemma-card" data-trilemma="lunatico">
+            <div class="card-icon-tag bg-blue-soft">Opção 1</div>
+            <h3 class="trilemma-card-title">Um Lunático?</h3>
+            <p class="trilemma-card-desc">
+              Se Ele não fosse Deus mas acreditasse genuinamente que era Deus e perdoava pecados contra a eternidade, seria alguém completamente desconectado da realidade — no nível de delírio psicótico extremo.
+            </p>
+            <div class="trilemma-verdict fail">
+              <span>Contradição com Seus Ensinamentos e Lucidez</span>
+            </div>
+          </div>
+
+          <!-- Option 2: Mentiroso -->
+          <div class="trilemma-card" data-trilemma="mentiroso">
+            <div class="card-icon-tag bg-purple-soft">Opção 2</div>
+            <h3 class="trilemma-card-title">Um Mentiroso?</h3>
+            <p class="trilemma-card-desc">
+              Se Ele sabia que não era Deus, mas pregava e afirmava ser o Juiz do mundo e perdoador dos pecados, teria sido o maior charlatão, impostor perverso e hipócrita da história da humanidade.
+            </p>
+            <div class="trilemma-verdict fail">
+              <span>Incompatível com Sua Vida Moral e Martírio</span>
+            </div>
+          </div>
+
+          <!-- Option 3: Senhor -->
+          <div class="trilemma-card highlight" data-trilemma="senhor">
+            <div class="card-icon-tag bg-gold">A Conclusão Lógica</div>
+            <h3 class="trilemma-card-title">O Próprio Senhor!</h3>
+            <p class="trilemma-card-desc">
+              Descartadas as duas hipóteses absurdas anteriores, a única opção intelectualmente honesta que resta é reconhecer que Ele era exatamente quem dizia ser: Deus encarnado.
+            </p>
+            <div class="trilemma-verdict success">
+              <span>A Única Escolha Racionalmente Coerente</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: GALERIA DE CITAÇÕES MEMORÁVEIS COM GERADOR DE CARD -->
+    <section class="section quotes-section" id="citacoes">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Tesouros Literários</span>
+          <h2 class="section-title">Palavras que Despertam a Alma</h2>
+          <p class="section-desc">
+            Explore as frases mais emblemáticas de Lewis. Copie, compartilhe ou gere cards visuais instantâneos para suas redes sociais.
+          </p>
+        </div>
+
+        <!-- Filter Tags -->
+        <div class="quote-filters" id="quoteFilters">
+          <button class="filter-btn active" data-tag="todos">Todas as Citações</button>
+          <button class="filter-btn" data-tag="orgulho">Sobre o Orgulho</button>
+          <button class="filter-btn" data-tag="fe">Sobre Fé e Razão</button>
+          <button class="filter-btn" data-tag="desejo">O Desejo Eterno</button>
+          <button class="filter-btn" data-tag="moral">A Lei Moral</button>
+        </div>
+
+        <!-- Quotes Grid -->
+        <div class="quotes-grid" id="quotesGrid">
+          <!-- Rendered via JS -->
+        </div>
+
+        <!-- Modal for Social Card Preview -->
+        <div class="modal-backdrop" id="cardModal">
+          <div class="modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+            <h3 class="modal-title">Card para Compartilhamento</h3>
+            <p class="modal-subtitle">Salve a imagem para postar no Instagram, Stories ou WhatsApp.</p>
+            <div class="canvas-wrapper">
+              <canvas id="quoteCardCanvas" width="1080" height="1080"></canvas>
+            </div>
+            <div class="modal-actions">
+              <button class="btn btn-primary" id="downloadCardBtn">
+                <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                Baixar Imagem (1080x1080 HD)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: FICHA TÉCNICA E DETALHES DA AMAZON (BENTO GRID) -->
+    <section class="section specs-section" id="detalhes">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Especificações da Edição</span>
+          <h2 class="section-title">Detalhes da Obra e da Publicação</h2>
+          <p class="section-desc">
+            Informações técnicas extraídas diretamente da edição oficial da Thomas Nelson Brasil.
+          </p>
+        </div>
+
+        <div class="specs-bento-grid">
+          <!-- Item 1: Capa Dura & Acabamento -->
+          <div class="bento-tile bento-feature">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            </div>
+            <span class="bento-tag">Acabamento Nobre</span>
+            <h3 class="bento-title">Capa Dura com Fitilho de Marcação</h3>
+            <p class="bento-desc">
+              Encadernação resistente e elegante, com verniz localizado na capa, papel de alta gramatura que não transfere tinta de marcadores e fita de tecido para acompanhar sua leitura.
+            </p>
+          </div>
+
+          <!-- Item 2: Tradutora Gabriele Greggersen -->
+          <div class="bento-tile">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <span class="bento-label">Tradução Especializada</span>
+            <h4 class="bento-value">Gabriele Greggersen</h4>
+            <p class="bento-sub">Doutora em História e Filosofia da Educação pela USP e a maior autoridade em C.S. Lewis no Brasil.</p>
+          </div>
+
+          <!-- Item 3: Dimensões e Páginas -->
+          <div class="bento-tile">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <span class="bento-label">Volume e Proporção</span>
+            <h4 class="bento-value">288 Páginas</h4>
+            <p class="bento-sub">21.4 x 14.0 x 2.0 cm • Peso agradável para leitura prolongada.</p>
+          </div>
+
+          <!-- Item 4: ISBN e Códigos -->
+          <div class="bento-tile">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9"></line><line x1="4" y1="15" x2="20" y2="15"></line><line x1="10" y1="3" x2="8" y2="21"></line><line x1="16" y1="3" x2="14" y2="21"></line></svg>
+            </div>
+            <span class="bento-label">Registros Oficiais</span>
+            <h4 class="bento-value font-mono">978-8578601775</h4>
+            <p class="bento-sub">ISBN-10: 8578601777 • Editora Thomas Nelson Brasil</p>
+          </div>
+
+          <!-- Item 5: Formatos Disponíveis -->
+          <div class="bento-tile bento-wide">
+            <div class="formats-row">
+              <div class="format-badge active">
+                <span class="f-type">Capa Dura</span>
+                <span class="f-price">R$ 34,09</span>
+                <span class="f-tag">Mais Recomendada</span>
+              </div>
+              <div class="format-badge">
+                <span class="f-type">Kindle eBook</span>
+                <span class="f-price">R$ 13,27</span>
+                <span class="f-tag">Download Instantâneo</span>
+              </div>
+              <div class="format-badge">
+                <span class="f-type">Audiolivro Audible</span>
+                <span class="f-price">R$ 0,00</span>
+                <span class="f-tag">No Teste Prime</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: SOBRE O AUTOR C.S. LEWIS -->
+    <section class="section author-section" id="sobre">
+      <div class="container">
+        <div class="author-card-grid">
+          <div class="author-photo-col">
+            <div class="author-frame">
+              <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/dler95k6pk0ipcpvebgrfc0iju._SY600_._SL200_._PQ50_._FMwebp_.jpg" alt="Foto histórica de Clive Staples Lewis" class="author-img">
+              <div class="author-years">1898 — 1963</div>
+            </div>
+          </div>
+          <div class="author-info-col">
+            <span class="section-kicker">O Autor</span>
+            <h2 class="author-name">Clive Staples Lewis</h2>
+            <p class="author-bio">
+              Professor e intelectual em Oxford e Cambridge, C.S. Lewis foi um dos pensadores cristãos mais influentes e brilhantes do mundo contemporâneo. Ateu durante grande parte de sua juventude, Lewis converteu-se ao cristianismo aos 32 anos após longos debates intelectuais com amigos íntimos, incluindo J.R.R. Tolkien.
+            </p>
+            <p class="author-bio-extra">
+              Sua capacidade única de articular argumentos filosóficos de alta complexidade com linguagem cristalina, analogias vívidas do cotidiano e profundo humor o transformou no mestre indiscutível da comunicação da fé.
+            </p>
+            <div class="author-works-list">
+              <span class="works-title">Outras Obras Essenciais de Lewis:</span>
+              <div class="works-pills">
+                <a href="https://www.amazon.com.br/Cartas-Um-Diabo-Seu-Aprendiz/dp/857860184X" target="_blank" rel="noopener noreferrer" class="work-pill">Cartas de um Diabo a seu Aprendiz</a>
+                <a href="https://www.amazon.com.br/Peso-Gl%C3%B3ria-C-S-Lewis/dp/8578600657" target="_blank" rel="noopener noreferrer" class="work-pill">O Peso da Glória</a>
+                <a href="https://www.amazon.com.br/Os-Quatro-Amores-C-S-Lewis/dp/8578601955" target="_blank" rel="noopener noreferrer" class="work-pill">Os Quatro Amores</a>
+                <a href="https://www.amazon.com.br/Cr%C3%B4nicas-N%C3%A1rnia-%C3%BAnico-capa-ilustrado/dp/6560051951" target="_blank" rel="noopener noreferrer" class="work-pill">As Crônicas de Nárnia</a>
+                <a href="https://www.amazon.com.br/aboli%C3%A7%C3%A3o-do-homem-Gabriele-Greggersen/dp/8578601890" target="_blank" rel="noopener noreferrer" class="work-pill">A Abolição do Homem</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: AVALIAÇÕES VERIFICADAS DA AMAZON -->
+    <section class="section reviews-section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-kicker">Reconhecimento dos Leitores</span>
+          <h2 class="section-title">O que Dizem Aqueles que Leram</h2>
+          <p class="section-desc">
+            Com média 4.9 de 5.0 estrelas, confira depoimentos reais de leitores que tiveram suas vidas e intelectos transformados pela obra.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">MB</div>
+              <div class="reviewer-meta">
+                <span class="reviewer-name">Marcelo Barbosa</span>
+                <span class="review-badge">Compra Verificada na Amazon</span>
+              </div>
+            </div>
+            <div class="review-rating">★★★★★</div>
+            <h4 class="review-headline">"Um livro fundamental para qualquer cristão ou cético"</h4>
+            <p class="review-body">
+              "Lewis tem uma clareza invejável. Ele não usa jargões teológicos inacessíveis, mas constrói sua lógica do chão até o céu com analogias que você nunca mais esquece. A tradução da Gabriele Greggersen nesta capa dura da Thomas Nelson é impecável!"
+            </p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">AN</div>
+              <div class="reviewer-meta">
+                <span class="reviewer-name">Ana Nogueira</span>
+                <span class="review-badge">Compra Verificada na Amazon</span>
+              </div>
+            </div>
+            <div class="review-rating">★★★★★</div>
+            <h4 class="review-headline">"O capítulo sobre o Orgulho mudou a minha vida"</h4>
+            <p class="review-body">
+              "O capítulo 'O Grande Pecado' é um soco no estômago de tanta lucidez. Nunca li ninguém descrever o orgulho e o ego humano com tamanha precisão cirúrgica. É um livro que releio todo ano."
+            </p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">FS</div>
+              <div class="reviewer-meta">
+                <span class="reviewer-name">Felipe Silveira</span>
+                <span class="review-badge">Compra Verificada na Amazon</span>
+              </div>
+            </div>
+            <div class="review-rating">★★★★★</div>
+            <h4 class="review-headline">"A edição em capa dura é deslumbrante e de alta qualidade"</h4>
+            <p class="review-body">
+              "A diagramação é super confortável, a fita de tecido para marcar página é muito útil e a capa dura é linda demais na estante. Chegou super rápido e muito bem embalado. Vale cada centavo!"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: GUIA / PLANO INTERATIVO DE LEITURA DOS 33 CAPÍTULOS -->
+    <section class="section tracker-section" id="plano-leitura">
+      <div class="container">
+        <div class="tracker-wrapper">
+          <div class="tracker-header">
+            <div>
+              <span class="section-kicker">Acompanhe Seu Progresso</span>
+              <h2 class="section-title">Plano de Leitura dos 33 Capítulos</h2>
+              <p class="tracker-lead">Marque os capítulos concluídos enquanto lê o seu exemplar físico ou Kindle. O progresso fica salvo automaticamente no seu navegador!</p>
+            </div>
+            <div class="progress-indicator-box">
+              <div class="circular-progress" id="circularProgress">
+                <span class="progress-percent" id="progressPercent">0%</span>
+              </div>
+              <span class="progress-caption" id="progressCaption">0 de 33 capítulos</span>
+            </div>
+          </div>
+
+          <div class="chapters-accordion" id="chaptersAccordion">
+            <!-- Rendered by JS -->
+          </div>
+
+          <div class="tracker-footer">
+            <button class="btn btn-secondary btn-sm" id="resetProgressBtn">Reiniciar Progresso</button>
+            <span class="tracker-save-status">💾 Progresso salvo localmente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CALL TO ACTION SECTION -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-content">
+            <span class="badge-gold">Adquira Seu Exemplar Hoje</span>
+            <h2 class="cta-banner-title">Dê um Passo em Direção à Clareza Intelectual e Espiritual</h2>
+            <p class="cta-banner-desc">
+              Aproveite o desconto exclusivo de <strong>47% OFF</strong> na Amazon Brasil com entrega rápida e garantia total de satisfação.
+            </p>
+            <div class="cta-banner-actions">
+              <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xl">
+                <span>Comprar Cristianismo Puro e Simples na Amazon (R$ 34,09)</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
+              </a>
+            </div>
+            <div class="cta-security-line">
+              <span>🔒 Transação Segura Amazon</span>
+              <span>•</span>
+              <span>🚚 Entrega Rápida com Prime</span>
+              <span>•</span>
+              <span>🔄 Devolução Garantida em até 30 Dias</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <div class="brand-monogram">CSL</div>
+          <div>
+            <h3 class="footer-title">C.S. Lewis — Cristianismo Puro e Simples</h3>
+            <p class="footer-desc">Página temática informativa e tributo literário desenvolvida com base nas informações oficiais da publicação e transcrições históricas da BBC.</p>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="f-col-title">Navegação Rápida</h4>
+          <a href="#hero">Início</a>
+          <a href="#radio-bbc">Voz da BBC</a>
+          <a href="#quatro-livros">Os 4 Livros</a>
+          <a href="#trilema">O Trilema de Lewis</a>
+          <a href="#citacoes">Citações</a>
+          <a href="#plano-leitura">Plano de Leitura</a>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="f-col-title">Onde Comprar</h4>
+          <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer">Amazon Brasil (Capa Dura)</a>
+          <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Cl%C3%A1ssicos-Lewis-ebook/dp/B0746Q6PLK" target="_blank" rel="noopener noreferrer">Kindle Store</a>
+          <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Cl%C3%A1ssicos-Lewis/dp/B0CK3M5DSB" target="_blank" rel="noopener noreferrer">Audible Brasil</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p class="copyright">© 2026 Tributo a C.S. Lewis. Dados de produto e capa protegidos por direitos da Editora Thomas Nelson Brasil / Amazon.com.br.</p>
+        <div class="footer-legal">
+          <span>Criado com foco em excelência tipográfica, rigor apologético e design moderno.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY FLOATING BOTTOM BAR (APPEARS ON SCROLL) -->
+  <aside class="sticky-buy-bar" id="stickyBuyBar" aria-hidden="true">
+    <div class="container sticky-bar-inner">
+      <div class="sticky-book-info">
+        <img src="https://m.media-amazon.com/images/I/91WAGXw7Y4L.jpg" alt="Miniatura Cristianismo Puro e Simples" class="sticky-thumb">
+        <div class="sticky-text">
+          <span class="sticky-title">Cristianismo Puro e Simples — C.S. Lewis</span>
+          <span class="sticky-sub">Capa Dura Especial • <strong>R$ 34,09</strong> <s class="text-muted">R$ 64,90</s> (-47%)</span>
+        </div>
+      </div>
+      <a href="https://www.amazon.com.br/Cristianismo-puro-simples-Gabriele-Greggersen/dp/8578601777" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+        <span>Garantir na Amazon</span>
+        <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
+      </a>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
